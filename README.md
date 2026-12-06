@@ -16,3 +16,6 @@ Este repositorio es público porque se utilizará GitHub Pages gratuito. Solo co
 GitHub Pages sirve estos archivos en HTTPS. En iPhone, abrir la URL con Safari y elegir Compartir → Añadir a pantalla de inicio. Los productos y fotos se guardan en IndexedDB local del navegador y no se suben al repositorio.
 
 La publicación automatizada requiere APIs oficiales, permisos y, para secretos OAuth, un backend seguro cuando la plataforma lo exija.
+
+
+<!-- Refresh GitHub Pages deployment -->
