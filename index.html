@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f1e9"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Timeless">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="stylesheet" href="styles.css"><title>TIMELESS LUXURY</title></head>
+<body>
+<header><div class="wordmark">TIMELESS <span>LUXURY</span></div><small>PRIVATE SELLER STUDIO</small></header>
+<main>
+<section class="hero"><div><small>YOUR LUXURY MARKETPLACE ASSISTANT</small><h1>Un producto.<br><em>Todos tus canales.</em></h1><p>Prepara una vez. Organiza y comparte desde tu iPhone.</p></div><div class="monogram">TL</div></section>
+<nav><button class="nav active" data-view="new">Nuevo anuncio</button><button class="nav" data-view="catalog">Mi catálogo</button></nav>
+<section id="new" class="view">
+<h2><i>01</i> Producto</h2>
+<label class="photo-picker"><input id="photos" type="file" accept="image/*,video/*" multiple><span class="plus">＋</span><b>Añadir fotos o vídeos</b><small>Se guardarán en este iPhone, dentro de la aplicación</small><div id="previews"></div></label>
+<div class="form">
+<label>Nombre del producto<input id="name" placeholder="Bolso de piel, modelo clásico"></label>
+<div class="two"><label>Precio (€)<input id="price" type="number" step=".01" min="0" placeholder="89.00"></label><label>Unidades<input id="stock" type="number" min="0" value="1"></label></div>
+<label>Descripción<textarea id="description" rows="5" placeholder="Estado, material, talla, medidas y detalles..."></textarea></label>
+<label>Estilo<select id="tone"><option>Elegante y exclusivo</option><option>Minimalista y sofisticado</option><option>Comercial y directo</option></select></label></div>
+<div class="ai"><b>✧ Asistente de IA</b><p>Esta versión crea un borrador local. La IA avanzada se conectará después mediante un servicio externo gratuito y autorizado.</p><button id="draft" class="secondary">Preparar texto de anuncio</button><textarea id="generated" rows="5" placeholder="Aquí aparecerá tu borrador..."></textarea><button id="copy" class="secondary">Copiar texto</button></div>
+<h2><i>02</i> Plataformas</h2><p class="hint">Marca dónde quieres compartir este producto.</p>
+<div class="channels" id="channels">
+<label><input type="checkbox" value="Instagram" checked><b>◎ Instagram</b><small>API profesional; si no, compartir manualmente</small></label>
+<label><input type="checkbox" value="Facebook" checked><b>f Facebook</b><small>API de páginas con permisos</small></label>
+<label><input type="checkbox" value="TikTok" checked><b>♪ TikTok</b><small>API sujeta a revisión</small></label>
+<label><input type="checkbox" value="Pinterest" checked><b>P Pinterest</b><small>API con autorización</small></label>
+<label><input type="checkbox" value="eBay" checked><b>eBay</b><small>API de vendedor</small></label>
+<label><input type="checkbox" value="Wallapop" checked><b>W Wallapop</b><small>Preparar y abrir plataforma</small></label>
+<label><input type="checkbox" value="Vinted" checked><b>Vinted</b><small>Integración Pro autorizada</small></label>
+<label><input type="checkbox" value="Milanuncios" checked><b>Milanuncios</b><small>Preparar y abrir plataforma</small></label></div>
+<button id="save" class="primary">Guardar producto en mi iPhone</button>
+<p class="footnote">Los productos y archivos se guardan en este navegador. Esta versión no publica automáticamente ni conecta cuentas.</p></section>
+<section id="catalog" class="view hidden"><h2><i>03</i> Mi catálogo</h2><div id="items"></div></section>
+</main><footer>TIMELESS LUXURY · PRIVATE & PERSONAL</footer><script src="app.js"></script></body></html>
